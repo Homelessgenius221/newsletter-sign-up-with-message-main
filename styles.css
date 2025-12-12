@@ -1,0 +1,216 @@
+:root {
+    /*colors*/
+    --Red: hsl(4, 100%, 67%);
+
+    --Blue800: hsl(234, 29%, 20%);
+    --Blue700: hsl(235, 18%, 26%);
+    --Grey: hsl(0, 0%,58%);
+    --White: hsl(0, 0%, 100%);
+    /*misc*/
+    
+}
+body {
+    color: var(--Blue800);
+    margin: 0;
+    box-sizing: border-box;
+    min-height: 100dvh;
+}
+* {
+    font-family: Roboto;
+}
+.main-container {
+    background-color: var(--White);
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+ .svg-container {
+    max-width: 100%;
+ }
+.sing-up-pic {
+    max-width: 100%;
+}
+
+.form-container {
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-left: 24px;
+}
+div h1 {
+    margin-bottom: 10px;
+}
+ul {
+    position: relative;
+    max-width: 76%;
+    margin: 0;
+   padding-left: 32px;
+}
+li {
+    list-style-type: none;
+    margin-top: 17px;
+}
+li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    width: 20px;
+    height: 20px;
+    background-image: url(assets/images/icon-list.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+input {
+    text-indent: 15px;
+}
+.email-input {
+    width: 90%;
+    height: 45px;
+    border-radius: 10px;
+}
+.input-container p {
+    margin-bottom: 0px;
+    font-size: 12px;
+    font-weight: 700;
+}
+.input-container {
+    position: relative;
+    margin-top: 20px;
+}
+.submit_button {
+    width: 92%;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 25px;
+    margin-bottom: 20px;
+    background-color: var(--Blue800);
+    color: var(--White);
+    font-weight: 700;
+    font-size: 16px;
+}
+.submit_button:hover {
+    background-color: var(--Blue700);
+}
+.submit_button.pressed {
+    transition: ease-in 0.15s;
+    transform: scale(0.96);
+}
+.message {
+    font-size: 12px;
+    font-weight: 500;
+    position: absolute;
+    top: 78px;
+    left: 0px;
+    z-index: 1;
+}
+.success-hidden {
+    display: none;
+}
+.success-visible {
+    display: block;
+    margin-left: 4%;
+    animation: slideIn 0.5s ease-out forwards;
+}
+@keyframes slideIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.thanksgiving_message {
+    color: var(--Blue800);
+}
+.confirm_message {
+    color: var(--Blue800);
+}
+.dismiss_button {
+    color: var(--White);
+    background-color: var(--Blue800);
+    border: none;
+    border-radius: 8px;
+    width: 96%;
+    height: 40px;
+}
+.success-icon {
+    margin-top: 40px;
+    animation: slideIn 0.5s ease-out forwards;
+}
+
+
+@media(min-width:375px) {
+    body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--Blue800);
+    }
+}
+
+@media(min-width: 1140px) {
+    body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--Blue700);
+    }
+    .main-container {
+        flex-direction: row-reverse;
+        border-radius: 20px;
+    }
+    .form-container {
+        padding-top: 80px;
+        margin-left: 40px;
+       height: 653px;
+       width: 392px;
+    }
+    .sing-up-pic {
+        height: 600px;
+        object-fit: cover;
+    }
+    .svg-container {
+        padding: 25px;
+    }
+    div h1 {
+        font-size: 55px;
+    }
+    ul {
+        max-width: 100%;
+    }
+    li {
+        margin-top: 14px;
+    }
+    .main-container.success {
+    width: 28em;
+    height: 28em;
+    flex-direction: column;
+    border-radius: 30px;
+    }
+    .success-icon {
+    width: 60px;
+    margin-right: 20em;
+    }
+    .success-container.success {
+    width: 85%;
+    padding-bottom: 40px;
+    }
+    .svg-container.success {
+
+        padding: 0;
+
+    }
+    .thanksgiving_message.success {
+    margin-top: 20px;
+    }
+    .dismiss_button.success {
+    margin-top: 25px;
+    height: 50px;
+    }
+}

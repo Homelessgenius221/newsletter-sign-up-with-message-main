@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Young+Serif&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+<div class="main-container" id="mainContainer">
+  <picture class="svg-container">
+    <source media="(min-width: 1140px)" srcset="assets/images/illustration-sign-up-desktop.svg" id="desktop-image">
+    <source media="(min-width: 375px)" srcset="assets/images/illustration-sign-up-tablet.svg" id="tablet-image">
+    <source media="(min-width: 0px)" srcset="assets/images/illustration-sign-up-mobile.svg" id="mobile-image">
+   <img alt="sing-up-image" class="sing-up-pic" id="image">
+ </picture>
+ <div class="form-container" id="form_container">
+  <h1>Stay updated!</h1>
+  <p>Join 60,000+ product managers receiving monthly updates on:</p>
+  <ul>
+    <li>Product discovery and building what matters</li>
+    <li>Measuring to ensure updates are a succes</li>
+    <li>And much more!</li>
+  </ul>
+  <form class="input-container" id="input-form" novalidate>
+   <p>Email address</p>
+   <input class="email-input" id="email" type="email" name="email" placeholder="email@company.com" required title="Enter correct email!">
+   <span class="message" id="check_message"></span>
+   <button class="submit_button" type="submit">Subscribe to monthly newsletter</button>
+  </form>
+ </div>
+ <div class="success-hidden success-container" id="success_container">
+  <h1 class="thanksgiving_message">Thanks for subscribing!</h1>
+  <p class="confirm_message">A confirmation email has been sent to <span id="your-email"> </span>. Please open it and click the button inside to confirm your subscription.</p>
+  <button class="dismiss_button" type="submit">Dismiss message</button>
+ </div>
+</div>
+ 
+</body>
+<script src="scripts/scripts.js"></script>
+</html>
